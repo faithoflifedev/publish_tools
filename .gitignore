@@ -8,3 +8,5 @@
 build/
 
 tool/publish_tools.yaml
+
+.vscode/
