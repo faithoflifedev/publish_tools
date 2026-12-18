@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2
+
+* fix: throw GrinderException when Homebrew deletion fails
+* fix: handle non-JSON output from pana
+* chore: update dependencies
+
 ## 1.0.1+1
 
 * feat: rename skills&#x2F;commit-message to skills&#x2F;publish-tools-commit-message

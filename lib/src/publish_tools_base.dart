@@ -8,7 +8,6 @@ import 'package:publish_tools/publish_tools.dart';
 import 'package:mustache_template/mustache.dart';
 import 'package:path/path.dart' as p;
 import 'package:publish_tools/src/service/repository_service.dart';
-import 'package:publish_tools/src/util/ext.dart';
 
 final projectDir = Directory.current;
 
@@ -525,7 +524,9 @@ final pubSpec = json.decode('$rawJson');
         quiet: true,
       );
 
-      final panaJson = json.decode(panaResult.split('}\n{').last);
+      final start = panaResult.indexOf('{');
+      final end = panaResult.lastIndexOf('}');
+      final panaJson = json.decode(panaResult.substring(start, end + 1));
 
       log('PUB POINTS: ${panaJson['scores']['grantedPoints']}');
     } catch (exception) {
