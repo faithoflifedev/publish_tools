@@ -1,4 +1,14 @@
 import 'package:github/github.dart';
+import 'package:grinder/grinder.dart';
+
+void ensureRepositoryDeletionSucceeded({
+  required bool success,
+  required RepositorySlug slug,
+}) {
+  if (!success) {
+    throw GrinderException('Could not delete repository - $slug');
+  }
+}
 
 class RepositoryService {
   final GitHub github;

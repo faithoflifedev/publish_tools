@@ -172,11 +172,11 @@ class PublishTools {
         final success =
             await github.repositories.deleteRepository(homebrewSlug);
 
-        if (!success) {
-          GrinderException('Could not delete repository - $homebrewSlug');
-        } else {
-          log('Removed $homebrewSlug repository.');
-        }
+        ensureRepositoryDeletionSucceeded(
+          success: success,
+          slug: homebrewSlug,
+        );
+        log('Removed $homebrewSlug repository.');
       } else {
         log('Repository $homebrewSlug could not be found.');
       }
