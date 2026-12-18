@@ -24,7 +24,7 @@ This package provides a set of [Grinder](https://pub.dev/packages/grinder) tasks
 - [Grinder Tasks](#grinder-tasks)
 - [In the next major release](#in-the-next-major-release)
 
-[![Buy me a coffee](https://www.buymeacoffee.com/assets/img/guidelines/download-assets-1.svg)](https://www.buymeacoffee.com/faithoflif2)
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy+me+a+coffee&emoji=&slug=faithoflif2&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://www.buymeacoffee.com/faithoflif2)
 
 [![Pub Package](https://img.shields.io/pub/v/publish_tools.svg?logo=dart&logoColor=00b9fc&color=blue&style=for-the-badge)](https://pub.dartlang.org/packages/publish_tools)
 [![Code Size](https://img.shields.io/github/languages/code-size/faithoflifedev/publish_tools?logo=github&logoColor=white&style=for-the-badge)](https://github.com/faithoflifedev/publish_tools)

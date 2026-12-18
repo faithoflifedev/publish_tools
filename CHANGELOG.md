@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+* docs: replace retired Buy Me a Coffee image with button API
+
 ## 1.0.2
 
 * fix: throw GrinderException when Homebrew deletion fails
